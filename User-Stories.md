@@ -11,7 +11,7 @@
  
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries
-    * So that I can try again without needing to refill forms I entered valid data into.
+ 
 
 ### Log in
 
@@ -21,125 +21,119 @@
     * I would like the website to log me in upon successful completion of the lob-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-up form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-      * So that I can try again without needing to refill forms I entered valid data into.
+    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries 
 
 ### Demo User
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
   * When I'm on either the `/signup` or `/login` pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
-      * So that I can test the site's features and functionality without needing to stop and enter credentials.
-
+     
 ### Log Out
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
-      * So that I can easily log out to keep my information secure.
 
-## Projects
+## Trails
 
-### Create Projects
+### Create Trail Detail Pages
 
-* As a logged in user, I want to be able to post a new project associated with my user profile - which could be personal or represent my business. I should see a Start a Project button in the navbar that leads to the new project form.
-  * When I'm on the `/new-project` page:
-    * I can fill out a form to submit a new project that includes project name, project description, project image(s), funding goal, and an optional reward.
-      * That way I can create more of a social media presence and gain some funding from other users.
+* As a logged in user, I want to be able to post a new trail detail page I should see a Create new Trail button in the navbar that leads to the new trail form.
+  * When I'm on the `/new-trail` page:
+    * I can fill out a form to submit a new trail that includes trail name, trail description, trail image(s), and additional information
+  
 
-### Viewing Projects
+### Read Trail Detail Pages
 
-* As a logged in _or_ logged out user, I want to be able to discover new projects that need funding.
+* As a logged in _or_ logged out user, I want to be able to discover new trails that are registered on the website
   * When I'm on the `/` page:
-    * I can view projects grouped with the following filters:
-      * Recommended
-      * Popular
-      * Ending Soon
+    * I can view trails grouped with the following filters:
+      * Hiking
+      * Biking
+      * Running
+      * Walking
 
-* As a logged in _or_ logged out user, I want to be able to view a specific Project and its associated Comments and General Information.
-  * When I'm on the `/projects/:project_id` page:
-    * I can view the content of the Project, as well as the associated Comments and General Information.
-      * That way I could determine if a project is interesting enough for me to fund it or keep up to date with it, and if I decide to back the project I can comment on it.
 
-### Updating Projects
+* As a logged in _or_ logged out user, I want to be able to view a specific Trail and its associated Comments and General Information.
+  * When I'm on the `/trails/:trail_id` page:
+    * I can view the content of the trail detail page, as well as the associated Comments and General Information.
+      
 
-* As a logged in user, I want to be able to edit my projects by clicking an Edit button associated with the Project from my 'Manage Projects' page that is accessible from the navbar upon login.
-  * When I'm on the `/projects/current` page:
-    * I can click "Edit" to make permanent changes to projects I have posted.
-      * So that I can fix any errors I make in my projects or update funding goal information, project photo, description, etc.
+### Updating Trail Detail Pages
 
-### Deleting Projects
+* As a logged in user, I want to be able to edit my trail detail pages by clicking an Edit button associated with the trail from my 'Manage Trails' page that is accessible from the navbar upon login.
+  * When I'm on the `/trails/current` page:
+    * I can click "Edit" to make permanent changes to trails I have posted.
+    
 
-* As a logged in user, I want to be able to delete my Projects by clicking a Delete button associated with the Project from my 'Manage Projects' page that is accessible from the navbar upon login.
-  * When I'm on the `/projects/current` page:
-    * I can click "Delete" to permanently delete a project I have posted with a modal that checks if I really want to delete it.
-      * So that when I realize I want to abandon a project, I can easily remove it.
+### Deleting Trail Detail Pages
 
-## Project Comments
+* As a logged in user, I want to be able to delete my trail detail pages by clicking a Delete button associated with the trail from my 'Manage Trails' page that is accessible from the navbar upon login.
+  * When I'm on the `/trails/current` page:
+    * I can click "Delete" to permanently delete a trail I have posted with a modal that checks if I really want to delete it.
+   
+
+## Trail Detail Page Comments
 
 ### Create Comment
 
-* As a logged in user, I want to be able to post new comments on a project IF I have backed the project.
-  * When I'm on the `/project/:projectId` page:
-    * I can write and submit a new comment if I have backed that project.
-      * So that I can share my thoughts with other users and the owner of the project.
+* As a logged in user, I want to be able to post new comments on a trail detail page.
+  * When I'm on the `/trails/:trailId` page:
+    * I can write and submit a new comment
+      
 
 ### Viewing Comments
 
-* As a logged in _or_ logged out user, I want to be able to view a project's existing comments.
-  * When I'm on the `/project/:projectId` page:
+* As a logged in _or_ logged out user, I want to be able to view a trails existing comments.
+  * When I'm on the `/trails/:trailId` page:
     * I can view the 15 most recent comments, with the most recent at the top.
-      * So that I can read the thoughts of other users.
+      
 
 
 ### Updating Comments
 
-* As a logged in user, I want to be able to edit my own comments by clicking an Edit button associated with the comment in the comments section of the project page.
-  * When I'm on the `/project/:projectId` page:
+* As a logged in user, I want to be able to edit my own comments by clicking an Edit button associated with the comment in the comments section of the trail detail page.
+  * When I'm on the `/trails/:trailId` page:
     * I can click "Edit" to make permanent changes to comments I have posted.
-      * So that I can fix any errors I make in my comments.
+     
 
 ### Deleting Comments
 
-* As a logged in user, I want to be able to delete my comment(s) by clicking a Delete button associated with the comment in the comments section of the project page.
-  * When I'm on the `/project/:projectId` page:
+* As a logged in user, I want to be able to delete my comment(s) by clicking a Delete button associated with the comment in the comments section of the trail detail page.
+  * When I'm on the `/trails/:trailId` page:
     * I can click "Delete" to permanently delete a comment I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+   
 
-## Project Backing and Rewards
+## Favorites
 
-### Viewing Rewards/Funding on a Project
+### Creating favorite designation on a trail
 
-* As a logged in _or_ logged out user, I want to be able to view a project's existing funding goal, funding progress, reward option, and a timeline of how long I have to back the project if I want to.
-  * When I'm on the `/project/:projectId` page:
-    * I can view the funding goal, how much funding the project has already received, the deadline to fund, and what the reward option will provide me if I fund via the reward.
+* As a logged in user, I want to be able to be able to click a button from either the trail detail tile, or the trail detail page which will designate that trail a "favorite"
+  
 
-### Add Funding to a Project
+### Reading favorite designations
 
-* As a logged in _or_ logged out user, I can back a project. If logged out, I will first be sent to the login page before being allowed to back the project.
-    * I can click a Back this Project button that will lead to a form at `/project/:project_id/funding` with options to pledge with or without a reward.
-      * So that I can support projects that I am interested in.
+* As a logged in user, I can read a list of all the spots that I have favorited.
+    
 
+### Deleting favorites designation
 
-### Viewing Rewards/Funding on a Project I have funded
-
-* As a logged in user, I want to be able to see a list of the projects I have funded, from a Manage my Projects button in the navbar.
-  * When I'm on the `/projects/current` page:
-    * I can see a list of projects I have funded, which can be clicked to see the information about that specific project
-      * So that I can keep track of funding transactions I have made and track the projects I have funded.
+* As a logged in user, I can remove favorited trails from my favorites list by clicking a delete favorite button 
+  
 
 ## Search Feature
 
-### Use the search bar to make an inital site-wide search for projects
+### Use the search bar to make an inital site-wide search for trails
 
-* As a logged in _or_ logged out user, I want to be able to search the Kickstarter site for projects with keywords like a category or name
+* As a logged in _or_ logged out user, I want to be able to search the AltTrails site for trails with keywords like a category or name
   * When I'm on any page:
     * I can type my search term into the search bar in the nav bar, which will lead me to a search results page at `/discover`.
-      * So that I can navigate through the website to find projects that are particularly interesting to me.
+    
 
-### Use the discover button to search with prebuilt options
+### Use the category buttons to search with prebuilt options
 
-* As a logged in _or_ logged out user, I want to be able to search the Kickstarter site for projects by category
-  * When I'm on any page:
-    * I can see a Discover button in the navbar that opens a dropdown menu with the list of project categories, which will lead me to a search results page at `/discover`.
-      * So that I can navigate through the website to find projects that are particularly interesting to me without needing to come up with the search query on my own.
+* As a logged in _or_ logged out user, I want to be able to search the AltTrails site for trails by category
+  * When I'm on the landing page:
+    * I can see a list of category buttons in the navbar that opens a dropdown menu with the list of project categories, which will lead me to a search results page at `/discover`.
+      
