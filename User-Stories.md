@@ -74,35 +74,35 @@
     * I can click "Delete" to permanently delete a trail I have posted with a modal that checks if I really want to delete it.
    
 
-## Trail Detail Page Comments
+## Trail Detail Page Reviews
 
-### Create Comment
+### Create Review
 
-* As a logged in user, I want to be able to post new comments on a trail detail page.
+* As a logged in user, I want to be able to post new reviews on a trail detail page.
   * When I'm on the `/trails/:trailId` page:
-    * I can write and submit a new comment
+    * I can write and submit a new review
       
 
-### Viewing Comments
+### Viewing Reviews
 
-* As a logged in _or_ logged out user, I want to be able to view a trails existing comments.
+* As a logged in _or_ logged out user, I want to be able to view a trails existing reviews.
   * When I'm on the `/trails/:trailId` page:
-    * I can view the 15 most recent comments, with the most recent at the top.
+    * I can view the 15 most recent reviews, with the most recent at the top.
       
 
 
-### Updating Comments
+### Updating Reviews
 
-* As a logged in user, I want to be able to edit my own comments by clicking an Edit button associated with the comment in the comments section of the trail detail page.
+* As a logged in user, I want to be able to edit my own reviews by clicking an Edit button associated with the review in the reviews section of the trail detail page.
   * When I'm on the `/trails/:trailId` page:
-    * I can click "Edit" to make permanent changes to comments I have posted.
+    * I can click "Edit" to make permanent changes to reviews I have posted.
      
 
-### Deleting Comments
+### Deleting Reviews
 
-* As a logged in user, I want to be able to delete my comment(s) by clicking a Delete button associated with the comment in the comments section of the trail detail page.
+* As a logged in user, I want to be able to delete my review(s) by clicking a Delete button associated with the review in the reviews section of the trail detail page.
   * When I'm on the `/trails/:trailId` page:
-    * I can click "Delete" to permanently delete a comment I have posted.
+    * I can click "Delete" to permanently delete a review I have posted.
    
 
 ## Favorites
@@ -120,11 +120,24 @@
 ### Deleting favorites designation
 
 * As a logged in user, I can remove favorited trails from my favorites list by clicking a delete favorite button 
-  
+
+## Collections feature
+
+### Creating a collection
+* As a logged in user, I can add any listed trail to a custom collection by clicking the plus button on the trail tile or on the trail detail page
+
+### Reading the collections
+* As a logged in or logged out user, I can view collections posted by other users from the landing page
+
+### Updating a collection
+* As a logged in user I can update the details of collections I have created by clicking the update button on the collection detail page
+
+### Deleting a collection
+* As a logged in user I can delete any collection which I have created by clicking the delete button on the collections detail page
 
 ## Search Feature
 
-### Use the search bar to make an inital site-wide search for trails
+### Use the search bar to make an initial site-wide search for trails
 
 * As a logged in _or_ logged out user, I want to be able to search the AltTrails site for trails with keywords like a category or name
   * When I'm on any page:
