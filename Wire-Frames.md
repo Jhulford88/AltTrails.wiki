@@ -1,6 +1,12 @@
 Landing Page
 ![Landing Page](https://github.com/Jhulford88/AltTrails/assets/116370584/ff0b3ecc-f93c-47cc-b1b9-ca1ca6a217ce)
 
+Login form
+![login](https://github.com/Jhulford88/AltTrails/assets/116370584/3a0d0743-eafa-4c77-b2b7-b9057ecf5a28)
+
+Signup form
+![signup form](https://github.com/Jhulford88/AltTrails/assets/116370584/68aa49da-8e2b-435a-aefe-6361acdcda48)
+
 Trail Detail Page
 ![Trail Detail Page](https://github.com/Jhulford88/AltTrails/assets/116370584/88bef101-c419-4e93-98c7-31553a05eaae)
 
