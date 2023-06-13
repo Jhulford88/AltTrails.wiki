@@ -19,6 +19,15 @@ AltTrails, and AllTrails clone, is a website for users to share trails for hikin
 * Owners of a favorite designation can READ, UPDATE or DELETE the favorite designation through their profile page
 
 
-## 4. Search / Categories 
+## 4. Collections
+* Logged in users can CREATE collections of existing trails
+* All users can Read collections of existing trails created by other users
+* Logged in users can UPDATE collections which they have created
+* Logged in users can DELETE collections which they have created
+
+
+## BONUS 1. Search / Categories 
 * All users can READ and UPDATE filtered trails based on what the user types into the search bar or by navigating through category links
 
+## BONUS 2. AWS Implementation
+* All photos loaded by users will be automatically hosted through AWS
