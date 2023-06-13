@@ -1,1 +1,1 @@
-![Screenshot 2023-06-13 at 1 21 00 PM](https://github.com/Jhulford88/AltTrails/assets/116370584/803cfaf5-05f5-4c7b-ba8d-b0487e1b9f32)
+![Screenshot 2023-06-13 at 4 31 46 PM](https://github.com/Jhulford88/AltTrails/assets/116370584/8a02665b-e3e3-4dd7-b089-066b158999e8)
