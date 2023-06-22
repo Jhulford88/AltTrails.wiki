@@ -33,14 +33,14 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to the landing page.
 
 ## Trails
 
 ### Create Trail Detail Pages
 
-* As a logged in user, I want to be able to post a new trail detail page I should see a Create new Trail button in the navbar that leads to the new trail form.
-  * When I'm on the `/new-trail` page:
+* As a logged in user, I want to be able to post a new trail detail page. I should see a Create new Trail button in the navbar that leads to the new trail form.
+  * When I'm on the `/trails/new` page:
     * I can fill out a form to submit a new trail that includes trail name, trail description, trail image(s), and additional information
   
 
@@ -48,28 +48,28 @@
 
 * As a logged in _or_ logged out user, I want to be able to discover new trails that are registered on the website
   * When I'm on the `/` page:
-    * I can view trails grouped with the following filters:
+    * I can view all trails and view trails grouped with the following filters:
       * Hiking
       * Biking
       * Running
       * Walking
 
 
-* As a logged in _or_ logged out user, I want to be able to view a specific Trail and its associated Comments and General Information.
+* As a logged in _or_ logged out user, I want to be able to view a specific Trail and its associated Reviews and General Information.
   * When I'm on the `/trails/:trail_id` page:
-    * I can view the content of the trail detail page, as well as the associated Comments and General Information.
+    * I can view the content of the trail detail page, as well as the associated Reviews and General Information.
       
 
 ### Updating Trail Detail Pages
 
-* As a logged in user, I want to be able to edit my trail detail pages by clicking an Edit button associated with the trail from my 'Manage Trails' page that is accessible from the navbar upon login.
+* As a logged in user, I want to be able to edit my trail detail pages by clicking an Edit button associated with the trail from my 'My Trails' page that is accessible from the navbar upon login.
   * When I'm on the `/trails/current` page:
-    * I can click "Edit" to make permanent changes to trails I have posted.
+    * I can click "Update" to make permanent changes to trails I have posted.
     
 
 ### Deleting Trail Detail Pages
 
-* As a logged in user, I want to be able to delete my trail detail pages by clicking a Delete button associated with the trail from my 'Manage Trails' page that is accessible from the navbar upon login.
+* As a logged in user, I want to be able to delete my trail detail pages by clicking a Delete button associated with the trail from my 'My Trails' page that is accessible from the navbar upon login.
   * When I'm on the `/trails/current` page:
     * I can click "Delete" to permanently delete a trail I have posted with a modal that checks if I really want to delete it.
    
@@ -87,7 +87,7 @@
 
 * As a logged in _or_ logged out user, I want to be able to view a trails existing reviews.
   * When I'm on the `/trails/:trailId` page:
-    * I can view the 15 most recent reviews, with the most recent at the top.
+    * I can view the 15 most recent reviews.
       
 
 
@@ -95,7 +95,7 @@
 
 * As a logged in user, I want to be able to edit my own reviews by clicking an Edit button associated with the review in the reviews section of the trail detail page.
   * When I'm on the `/trails/:trailId` page:
-    * I can click "Edit" to make permanent changes to reviews I have posted.
+    * I can click "update" to make permanent changes to reviews I have posted.
      
 
 ### Deleting Reviews
@@ -109,19 +109,19 @@
 
 ### Creating favorite designation on a trail
 
-* As a logged in user, I want to be able to be able to click a button from either the trail detail tile, or the trail detail page which will designate that trail a "favorite"
+* As a logged in user, I want to be able to be able to click a button from the trail detail page which will designate that trail a "favorite"
   
 
 ### Reading favorite designations
 
-* As a logged in user, I can read a list of all the spots that I have favorited.
+* As a logged in user, I can read a list of all the spots that I have favorited on the 'My Trails' page.
     
 
 ### Deleting favorites designation
 
-* As a logged in user, I can remove favorited trails from my favorites list by clicking a delete favorite button 
+* As a logged in user, I can remove favorited trails from my favorites list by clicking a delete favorite button on the 'My Trails' page.
 
-## Collections feature
+## Collections feature (Coming soon!)
 
 ### Creating a collection
 * As a logged in user, I can add any listed trail to a custom collection by clicking the plus button on the trail tile or on the trail detail page
@@ -135,7 +135,7 @@
 ### Deleting a collection
 * As a logged in user I can delete any collection which I have created by clicking the delete button on the collections detail page
 
-## Search Feature
+## Search Feature (Coming soon!)
 
 ### Use the search bar to make an initial site-wide search for trails
 
